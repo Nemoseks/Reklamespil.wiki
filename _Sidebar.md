@@ -1,6 +1,6 @@
 **Wiki**
 
-Her er linket til spillet (https://scratch.mit.edu/projects/1227311866/)
+[Spillets link](https://scratch.mit.edu/projects/1227311866/)
 
 
 **Reklame spil**
