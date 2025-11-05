@@ -1,3 +1,3 @@
 **Wiki**
 
-**Spillets idé**
+Spillets idé
