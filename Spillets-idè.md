@@ -1,0 +1,1 @@
+Ideen med vores spil, var at skyde skrald som en skraldemand, for at redde jorden fra en naturkatastrofe.
